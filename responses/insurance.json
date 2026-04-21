@@ -1,0 +1,3340 @@
+{
+    "data": {
+    "responseString": {
+        "data": {
+            "packages": [
+                {
+                    "packageDetails": {
+                        "package_code": "ADOBE_GTL_1",
+                        "plan_codes": [
+                            {
+                                "code": "HDFC_BANK_GTL_18_45_1_ADOBE",
+                                "name": "Hdfc Bank Gtl 1",
+                                "products": [
+                                    {
+                                        "code": "HDFC_LIFE_GOP",
+                                        "meta_data": {
+                                            "product_description": null,
+                                            "product_name": "HDFC Life - GOP(GTL)",
+                                            "carrier_name": "HDFC Life",
+                                            "carrier_logo": "https://api.ins.hdfcbankuat.com/api_service/attachment/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBclFFIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--09f9707fe27700e99b3cd100e94cfc91cddd3441"
+                                        },
+                                        "priority": 1,
+                                        "plan_groups": [
+                                            {
+                                                "tenure_unit": "year",
+                                                "sum_insured": 1000000,
+                                                "start_price": 4543,
+                                                "priority": 1,
+                                                "tenure": 1
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "code": "HDFC_BANK_GTL_18_45_2_ADOBE",
+                                "name": "Hdfc Bank Gtl 2",
+                                "products": [
+                                    {
+                                        "code": "HDFC_LIFE_GOP",
+                                        "meta_data": {
+                                            "product_description": null,
+                                            "product_name": "HDFC Life - GOP(GTL)",
+                                            "carrier_name": "HDFC Life",
+                                            "carrier_logo": "https://api.ins.hdfcbankuat.com/api_service/attachment/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBclFFIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--09f9707fe27700e99b3cd100e94cfc91cddd3441"
+                                        },
+                                        "priority": 1,
+                                        "plan_groups": [
+                                            {
+                                                "tenure_unit": "year",
+                                                "sum_insured": 1500000,
+                                                "start_price": 6814.5,
+                                                "priority": 1,
+                                                "tenure": 1
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "code": "HDFC_BANK_GTL_18_45_3_ADOBE",
+                                "name": "Hdfc Bank Gtl 3",
+                                "products": [
+                                    {
+                                        "code": "HDFC_LIFE_GOP",
+                                        "meta_data": {
+                                            "product_description": null,
+                                            "product_name": "HDFC Life - GOP(GTL)",
+                                            "carrier_name": "HDFC Life",
+                                            "carrier_logo": "https://api.ins.hdfcbankuat.com/api_service/attachment/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBclFFIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--09f9707fe27700e99b3cd100e94cfc91cddd3441"
+                                        },
+                                        "priority": 1,
+                                        "plan_groups": [
+                                            {
+                                                "tenure_unit": "year",
+                                                "sum_insured": 2000000,
+                                                "start_price": 9086,
+                                                "priority": 1,
+                                                "tenure": 1
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "code": "HDFC_BANK_GTL_18_45_4_ADOBE",
+                                "name": "Hdfc Bank Gtl 4",
+                                "products": [
+                                    {
+                                        "code": "HDFC_LIFE_GOP",
+                                        "meta_data": {
+                                            "product_description": null,
+                                            "product_name": "HDFC Life - GOP(GTL)",
+                                            "carrier_name": "HDFC Life",
+                                            "carrier_logo": "https://api.ins.hdfcbankuat.com/api_service/attachment/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBclFFIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--09f9707fe27700e99b3cd100e94cfc91cddd3441"
+                                        },
+                                        "priority": 1,
+                                        "plan_groups": [
+                                            {
+                                                "tenure_unit": "year",
+                                                "sum_insured": 2500000,
+                                                "start_price": 11357.5,
+                                                "priority": 1,
+                                                "tenure": 1
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ],
+                        "pricing_params": [
+                            "pricing_input_questions",
+                            "proposer_dob"
+                        ],
+                        "package_name": "GTL_SAVINGS",
+                        "description": "GTL_SAVINGS",
+                        "type": "SINGLE",
+                        "priority": 1
+                    },
+                    "proposalQuestions": [
+                        {
+                            "value_type": null,
+                            "question_key": "ghd_questions",
+                            "question": null,
+                            "description": null,
+                            "section": "ghd",
+                            "is_mandatory": false,
+                            "is_editable": true,
+                            "sub_questions": [
+                                {
+                                    "value_type": "checkbox",
+                                    "question_key": "good_health_declaration",
+                                    "question": "I declare that I am in a sound state of health.\r\n\r\nI hereby declare that, as of the date of this declaration, I do not have any history of, have never suffered from or currently suffering from medical conditions such as, but not limited to, high blood pressure, chest pain, heart attack or any other heart condition; stroke, transient ischemic attack or any other cerebrovascular disease; diabetes or any other endocrinal disease; kidney disease; HIV / AIDS or AIDS related complex; any cancer or tumor; asthma or any other respiratory disease; any mental or nervous disease; hepatitis or any other liver disease; blood disorders; digestive and bowel disorders; paraplegia, physical disability or any other disorder of the bones, spine or muscle; any other disease, disorder or disability, not mentioned above and excluding minor impairment such as common cough or cold. I have never undergone or expect to undergo any surgical procedure for any illness, ailment, disease or disability. In the last 5 years, I have not received any form of medication for more than 7 consecutive days or been absent from work for more than 7 days.\r\n\r\nFor Female Lives: I further declare that presently I am not pregnant or I do not have a history in the past of an abortion, miscarriage or caesarian section due to complications during pregnancy or due to any other cause, I have not given birth to a child with any congenital disorder such as Down Syndrome, congenital heart disease, etc and I have not ever had any disease of breast, uterus, cervix, ovaries or any other part of the reproductive system.\r\n\r\nI further declare that, as of the date of this declaration, I do not engage or intend to engage in any business, sport or occupation of a hazardous nature. I declare that, I do not have any history of conviction under any criminal proceedings in India or abroad.\r\n\r\nI understand, agree and confirm that these statements and this declaration are basis of the contract between the insurer and the policyholder. If any untrue statement are contained herein or there has been any non disclosure of any material fact, the policy to be issued by the insurer in the name of the policyholder may be treated as void as far as I am concerned.\r\n\r\nI confirm that I have read and understood, the rules and any additional rules of the plan, the standard Policy provisions and any additional provisions that govern the policy to be issued by insurer in the name of the policyholder and on my life, and I agree and confirm that the same shall be binding on me. I authorise the policyholder to disclose to the insurer such particulars as they may require including the details given above and any changes to the same pay the premium payable on my behalf /collected from me to the Insurer. I understand that any statutory levy or charges including any indirect tax may be charged to me either now or in future by the insurer and I agree to pay the same. I understand that HDFC Life Insurance Company Ltd has the right to reject a proposal without giving reasons thereto and client to give an undertaking thereof that he shall not raise any claims thereof. I understand the significance of the contract and the contract will be governed by the provisions of the Insurance Act 1938 as amended from time to time and that the same will not commence until written acceptance of this application by Insurer issue on its normal terms and conditions is received.",
+                                    "description": null,
+                                    "section": "Good Health Declaration",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202087,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Policy can't be issued as good_health_declaration answer is not ticked as true.",
+                                        "validation_value": "^true$"
+                                    }
+                                }
+                            ],
+                            "sequence": 0,
+                            "can_comment": false,
+                            "stage": null,
+                            "options": [],
+                            "special_option": {
+                                "data": null,
+                                "action": null,
+                                "message": null,
+                                "option": []
+                            },
+                            "id": 202086,
+                            "page": "USERINFO",
+                            "validations": {
+                                "validation_type": null,
+                                "validation_message": null,
+                                "validation_value": null
+                            }
+                        },
+                        {
+                            "value_type": null,
+                            "question_key": "your_details",
+                            "question": null,
+                            "description": null,
+                            "section": "Your details",
+                            "is_mandatory": false,
+                            "is_editable": true,
+                            "sub_questions": [
+                                {
+                                    "value_type": "text",
+                                    "question_key": "proposer_pan",
+                                    "question": "PAN",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 2,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202112,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "proposer_first_name",
+                                    "question": "First Name",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 2,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202090,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Proposer First Name",
+                                        "validation_value": "^[a-zA-Z/.-][a-zA-Z /.-]{0,124}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "number",
+                                    "question_key": "pincode",
+                                    "question": "Pincode",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 6,
+                                    "can_comment": false,
+                                    "stage": "5",
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202111,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please enter correct zipcode",
+                                        "validation_value": "^([0-9]{6})$"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "city",
+                                    "question": "City",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 7,
+                                    "can_comment": false,
+                                    "stage": "6",
+                                    "options": [],
+                                    "special_option": {
+                                        "data": "^[a-zA-Z]{3,125}$",
+                                        "action": "regex",
+                                        "message": "Please Enter Valid City",
+                                        "option": []
+                                    },
+                                    "id": 202109,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Valid City",
+                                        "validation_value": "^[a-zA-Z0-9 .-][a-zA-Z0-9 .-]{0,124}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "state",
+                                    "question": "State",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 8,
+                                    "can_comment": false,
+                                    "stage": "6",
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202110,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please enter correct state",
+                                        "validation_value": "^[a-zA-Z ]{3,125}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "switch",
+                                    "question_key": "proposer_gender",
+                                    "question": "Gender",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [
+                                        "male",
+                                        "female",
+                                        "transgender"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202094,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "address",
+                                    "question_key": "address",
+                                    "question": "Address",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": "{\n \"fields\": [\n \"address_line_1\",\n \"address_line_2\",\n \"pincode\"\n ]\n}",
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202095,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "string",
+                                    "question_key": "lg_code",
+                                    "question": "LG Code",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202105,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Value",
+                                        "validation_value": "^([a-zA-Z0-9]){1,}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "phone_number",
+                                    "question_key": "proposer_phone_number",
+                                    "question": "Mobile Number",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202092,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please enter correct proposer_phone_number",
+                                        "validation_value": "^[6-9]{1}[0-9]{9}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "string",
+                                    "question_key": "ext_transaction_id",
+                                    "question": "External Transaction Id",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202089,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Ext Transaction ID Max length allowed is 20",
+                                        "validation_value": "^.{1,20}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "proposer_last_name",
+                                    "question": "Last Name",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202091,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Proposer Last Name",
+                                        "validation_value": "^[a-zA-Z/.-][a-zA-Z /.-]{0,124}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "email",
+                                    "question_key": "proposer_email",
+                                    "question": "Email",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": "",
+                                    "options": [],
+                                    "special_option": {
+                                        "data": "",
+                                        "action": "",
+                                        "message": "",
+                                        "option": []
+                                    },
+                                    "id": 202093,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Proposer Email",
+                                        "validation_value": "^[a-zA-Z0-9._%+-]{1,}[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]{2,}+.[a-zA-Z]{2,}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "address_line_2",
+                                    "question": "Address Line 2",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202108,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Address field should be atmost 255 characters",
+                                        "validation_value": "^.{0,255}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "address_line_1",
+                                    "question": "Address Line 1",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202107,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Address field should be atmost 255 characters",
+                                        "validation_value": "^.{0,255}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "string",
+                                    "question_key": "lc_code",
+                                    "question": "LC Code",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202106,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Value",
+                                        "validation_value": "^([a-zA-Z0-9]){1,}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "subchannel",
+                                    "question": "Subchannel",
+                                    "description": null,
+                                    "section": "Your details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202120,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please enter a valid Subchannel",
+                                        "validation_value": "^[a-zA-Z0-9 ()_&/]{2,30}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "address_type",
+                                    "question": "Address Type",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202121,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Address Type",
+                                        "validation_value": "^[a-zA-Z ]{1,50}$"
+                                    }
+                                }
+                            ],
+                            "sequence": 0,
+                            "can_comment": false,
+                            "stage": null,
+                            "options": [],
+                            "special_option": {
+                                "data": null,
+                                "action": null,
+                                "message": null,
+                                "option": []
+                            },
+                            "id": 202088,
+                            "page": "USERINFO",
+                            "validations": {
+                                "validation_type": null,
+                                "validation_message": null,
+                                "validation_value": null
+                            }
+                        },
+                        {
+                            "value_type": null,
+                            "question_key": "nominee_details",
+                            "question": null,
+                            "description": null,
+                            "section": "nominee_details",
+                            "is_mandatory": false,
+                            "is_editable": true,
+                            "sub_questions": [
+                                {
+                                    "value_type": "text",
+                                    "question_key": "nominee_first_name",
+                                    "question": "Nominee First Name",
+                                    "description": null,
+                                    "section": "nominee_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202097,
+                                    "page": "NOMINEEINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Nominee First Name",
+                                        "validation_value": "^[a-zA-Z/.-][a-zA-Z /.-]{0,124}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "nominee_last_name",
+                                    "question": "Nominee Last Name",
+                                    "description": null,
+                                    "section": "nominee_details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202098,
+                                    "page": "NOMINEEINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Nominee Last Name",
+                                        "validation_value": "^[a-zA-Z/.-][a-zA-Z /.-]{0,124}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "switch",
+                                    "question_key": "nominee_gender",
+                                    "question": "Nominee Gender",
+                                    "description": null,
+                                    "section": "nominee_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [
+                                        "male",
+                                        "female",
+                                        "transgender"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202099,
+                                    "page": "NOMINEEINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "date",
+                                    "question_key": "nominee_dob",
+                                    "question": "Nominee DOB",
+                                    "description": null,
+                                    "section": "nominee_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202100,
+                                    "page": "NOMINEEINFO",
+                                    "validations": {
+                                        "validation_type": "range",
+                                        "validation_message": "Please Enter Valid Nominee DOB Between 0 to 150",
+                                        "validation_value": "0, 150"
+                                    }
+                                },
+                                {
+                                    "value_type": "dropdown",
+                                    "question_key": "nominee_relation",
+                                    "question": "Nominee Relation",
+                                    "description": null,
+                                    "section": "nominee_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [
+                                        "brother",
+                                        "daughter-in-law",
+                                        "daughter",
+                                        "father",
+                                        "father-in-law",
+                                        "grand daughter",
+                                        "grand father",
+                                        "grand mother",
+                                        "grand son",
+                                        "husband",
+                                        "mother",
+                                        "mother-in-law",
+                                        "nephew",
+                                        "niece",
+                                        "sister",
+                                        "son-in-law",
+                                        "son",
+                                        "wife"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202101,
+                                    "page": "NOMINEEINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "phone_number",
+                                    "question_key": "nominee_phone_number",
+                                    "question": "Nominee Phone Number",
+                                    "description": null,
+                                    "section": "nominee_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202102,
+                                    "page": "NOMINEEINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please enter correct Nominee Phone Number",
+                                        "validation_value": "^[6-9]{1}[0-9]{9}$"
+                                    }
+                                }
+                            ],
+                            "sequence": 0,
+                            "can_comment": false,
+                            "stage": null,
+                            "options": [],
+                            "special_option": {
+                                "data": null,
+                                "action": null,
+                                "message": null,
+                                "option": []
+                            },
+                            "id": 202096,
+                            "page": "NOMINEEINFO",
+                            "validations": {
+                                "validation_type": null,
+                                "validation_message": null,
+                                "validation_value": null
+                            }
+                        },
+                        {
+                            "value_type": null,
+                            "question_key": "appointee_details",
+                            "question": null,
+                            "description": null,
+                            "section": "Appointee Details",
+                            "is_mandatory": false,
+                            "is_editable": true,
+                            "sub_questions": [
+                                {
+                                    "value_type": "text",
+                                    "question_key": "appointee_first_name",
+                                    "question": "Appointee First Name",
+                                    "description": null,
+                                    "section": "Appointee Details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202114,
+                                    "page": "APPOINTEEINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Appointee First Name",
+                                        "validation_value": "^[a-zA-Z/.-][a-zA-Z /.-]{0,124}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "appointee_last_name",
+                                    "question": "Appointee last Name",
+                                    "description": null,
+                                    "section": "Appointee Details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202115,
+                                    "page": "APPOINTEEINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Appointee Last Name",
+                                        "validation_value": "^[a-zA-Z/.-][a-zA-Z /.-]{0,124}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "switch",
+                                    "question_key": "appointee_gender",
+                                    "question": "Appointee Gender",
+                                    "description": null,
+                                    "section": "Appointee Details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [
+                                        "male",
+                                        "female",
+                                        "transgender"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202116,
+                                    "page": "APPOINTEEINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": "Please Enter Valid Appointee Gender",
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "date",
+                                    "question_key": "appointee_dob",
+                                    "question": "Appointee DOB",
+                                    "description": null,
+                                    "section": "Appointee Details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202117,
+                                    "page": "APPOINTEEINFO",
+                                    "validations": {
+                                        "validation_type": "range",
+                                        "validation_message": "Please Enter Valid Appointee DOB Between 18 to 150",
+                                        "validation_value": "17.9986, 149.9986"
+                                    }
+                                },
+                                {
+                                    "value_type": "dropdown",
+                                    "question_key": "appointee_relation",
+                                    "question": "Appointee Relation",
+                                    "description": null,
+                                    "section": "Appointee Details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [
+                                        "brother",
+                                        "father",
+                                        "father-in-law",
+                                        "grand mother",
+                                        "grand father",
+                                        "great grand father",
+                                        "great grand mother",
+                                        "mother",
+                                        "mother-in-law",
+                                        "sister",
+                                        "uncle"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202118,
+                                    "page": "APPOINTEEINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": "Please Enter Valid Appointee Relation",
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "phone_number",
+                                    "question_key": "appointee_phone_number",
+                                    "question": "Appointee Phone Number",
+                                    "description": null,
+                                    "section": "Appointee Details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202119,
+                                    "page": "APPOINTEEINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please enter correct Appointee Phone Number",
+                                        "validation_value": "^[6-9]{1}[0-9]{9}$"
+                                    }
+                                }
+                            ],
+                            "sequence": 0,
+                            "can_comment": false,
+                            "stage": null,
+                            "options": [],
+                            "special_option": {
+                                "data": null,
+                                "action": null,
+                                "message": null,
+                                "option": []
+                            },
+                            "id": 202113,
+                            "page": "APPOINTEEINFO",
+                            "validations": {
+                                "validation_type": null,
+                                "validation_message": null,
+                                "validation_value": null
+                            }
+                        }
+                    ],
+                    "pricingQuestions": [
+                        {
+                            "value_type": null,
+                            "question_key": "pricing_input_questions",
+                            "question": null,
+                            "description": null,
+                            "section": "pricing_questions",
+                            "is_mandatory": false,
+                            "is_editable": true,
+                            "sub_questions": [
+                                {
+                                    "value_type": "date",
+                                    "question_key": "proposer_dob",
+                                    "question": "Proposer DOB",
+                                    "description": null,
+                                    "section": "pricing_questions",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 202104,
+                                    "page": null,
+                                    "validations": {
+                                        "validation_type": "range",
+                                        "validation_message": "Please Enter Proposer DOB Between 18 to 55",
+                                        "validation_value": "18, 54.9999"
+                                    }
+                                }
+                            ],
+                            "sequence": 0,
+                            "can_comment": false,
+                            "stage": null,
+                            "options": [],
+                            "special_option": {
+                                "data": null,
+                                "action": null,
+                                "message": null,
+                                "option": []
+                            },
+                            "id": 202103,
+                            "page": null,
+                            "validations": {
+                                "validation_type": null,
+                                "validation_message": null,
+                                "validation_value": null
+                            }
+                        }
+                    ],
+                    "content": {
+                        "background_color": null,
+                        "sections": [
+                            {
+                                "code": "GTL_DispName",
+                                "widget_sub_type": "bullet_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "Plan smart, protect your family with HDFC Life Group Term Insurance Plan",
+                                        "id": 396698,
+                                        "info": "HDFC Life Group Term Insurance Plan"
+                                    }
+                                ],
+                                "id": 83803,
+                                "title": "DisplayName",
+                                "alignment": "",
+                                "section_key": "ADOBE_GTL_1_a35b",
+                                "widget_type": "content",
+                                "order": 4
+                            },
+                            {
+                                "code": "GTL_Highlights",
+                                "widget_sub_type": "bullet_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "clock",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396699,
+                                        "info": "Group Term cover exclusively for HDFC bank customers"
+                                    },
+                                    {
+                                        "sequence": 1,
+                                        "info_3": "moneyChange",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396700,
+                                        "info": "The Product is 1 yr renewable product. Age entry is 18- 55 | Coverage upto 25L"
+                                    },
+                                    {
+                                        "sequence": 2,
+                                        "info_3": "tickCircle",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396701,
+                                        "info": "Simple Journey with no Medicals | Quick Issuance with no additional proofs"
+                                    }
+                                ],
+                                "id": 83804,
+                                "title": "Highlights",
+                                "alignment": "",
+                                "section_key": "ADOBE_GTL_1_44dd",
+                                "widget_type": "content",
+                                "order": 4
+                            },
+                            {
+                                "code": "GTL_Features",
+                                "widget_sub_type": "bullet_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "moneyChange",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396702,
+                                        "info": "Term Insurance Plan with one year renewable premium"
+                                    },
+                                    {
+                                        "sequence": 1,
+                                        "info_3": "heart",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396703,
+                                        "info": "Sum Assured payable to Nominee on death of the covered member - Accidental & Natural Both"
+                                    },
+                                    {
+                                        "sequence": 2,
+                                        "info_3": "medicalInsurance",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396704,
+                                        "info": "Simplified -Enrolment process"
+                                    },
+                                    {
+                                        "sequence": 3,
+                                        "info_3": "shieldTick",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396705,
+                                        "info": "Easy Claim settlement process enabling speedy & quick settlement."
+                                    },
+                                    {
+                                        "sequence": 4,
+                                        "info_3": "emptyWalletAdd",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396706,
+                                        "info": "No Maturity Benefit"
+                                    },
+                                    {
+                                        "sequence": 5,
+                                        "info_3": "moneyCash",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396707,
+                                        "info": "Tax Benefits may be available as per prevailing tax laws. You are requested to consult your tax advisor"
+                                    }
+                                ],
+                                "id": 83805,
+                                "title": "Features & Benefits",
+                                "alignment": "",
+                                "section_key": "ADOBE_GTL_1_8fd7",
+                                "widget_type": "content",
+                                "order": 4
+                            },
+                            {
+                                "code": "GTL_Exclusions",
+                                "widget_sub_type": "info_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "Exclusions On Basic Death Benefit - If the member dies due to suicide within 12 months from the date of joining the scheme, the nominee shall be entitled to get at least 80% of the total premiums paid till the date of death or the surrender value available as on the date of death whichever is higher, where total premiums paid refers to total of all the premiums received, excluding any extra premium, any rider premium and taxes",
+                                        "id": 396708,
+                                        "info": "Suicide Exclusions"
+                                    }
+                                ],
+                                "id": 83806,
+                                "title": "Exclusions",
+                                "alignment": "",
+                                "section_key": "ADOBE_GTL_1_97e7",
+                                "widget_type": "content",
+                                "order": 4
+                            },
+                            {
+                                "code": "GTL_TnC",
+                                "widget_sub_type": "bullet_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396709,
+                                        "info": "Minimum account balance will be as per account types"
+                                    },
+                                    {
+                                        "sequence": 1,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396710,
+                                        "info": "Compulsory DOGH"
+                                    },
+                                    {
+                                        "sequence": 2,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396711,
+                                        "info": "Only one policy per person and Not eligible to opt for cover if already opted for cover under same account"
+                                    },
+                                    {
+                                        "sequence": 3,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396712,
+                                        "info": "Insurance cover to be offered post all the on boarding process for savings account is done"
+                                    },
+                                    {
+                                        "sequence": 4,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396713,
+                                        "info": "Above rates applicable only for digitally on-boarded customers"
+                                    },
+                                    {
+                                        "sequence": 5,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 396714,
+                                        "info": "In case of multiple accounts, the customer can opt for insurance cover only once"
+                                    }
+                                ],
+                                "id": 83807,
+                                "title": "Terms & Conditions",
+                                "alignment": "",
+                                "section_key": "ADOBE_GTL_1_2edd",
+                                "widget_type": "content",
+                                "order": 4
+                            }
+                        ]
+                    }
+                },
+                {
+                    "packageDetails": {
+                        "package_code": "ADOBE_GHI",
+                        "plan_codes": [
+                            {
+                                "code": "HDFC_ERGO_GAHP__500000_1_year_ADOBE",
+                                "name": "Hdfc Ergo Ghi 5L",
+                                "products": [
+                                    {
+                                        "code": "HDFC_ERGO_GAHP",
+                                        "meta_data": {
+                                            "product_description": null,
+                                            "product_name": "HDFC Ergo - GAHP",
+                                            "carrier_name": "HDFC ERGO",
+                                            "carrier_logo": "https://api.ins.hdfcbankuat.com/api_service/attachment/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaGNQIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--c91de5652e99118a52a2ea6b3d5d35d6ad7ef592"
+                                        },
+                                        "priority": 1,
+                                        "plan_groups": [
+                                            {
+                                                "tenure_unit": "year",
+                                                "sum_insured": 500000,
+                                                "start_price": 8364,
+                                                "priority": 1,
+                                                "tenure": 1
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "code": "HDFC_ERGO_GAHP__1000000_1_year_ADOBE",
+                                "name": "Hdfc Ergo Ghi 10L",
+                                "products": [
+                                    {
+                                        "code": "HDFC_ERGO_GAHP",
+                                        "meta_data": {
+                                            "product_description": null,
+                                            "product_name": "HDFC Ergo - GAHP",
+                                            "carrier_name": "HDFC ERGO",
+                                            "carrier_logo": "https://api.ins.hdfcbankuat.com/api_service/attachment/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaGNQIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--c91de5652e99118a52a2ea6b3d5d35d6ad7ef592"
+                                        },
+                                        "priority": 1,
+                                        "plan_groups": [
+                                            {
+                                                "tenure_unit": "year",
+                                                "sum_insured": 1000000,
+                                                "start_price": 9119,
+                                                "priority": 1,
+                                                "tenure": 1
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "code": "HDFC_ERGO_GAHP__2500000_1_year_ADOBE",
+                                "name": "Hdfc Ergo Ghi 25L",
+                                "products": [
+                                    {
+                                        "code": "HDFC_ERGO_GAHP",
+                                        "meta_data": {
+                                            "product_description": null,
+                                            "product_name": "HDFC Ergo - GAHP",
+                                            "carrier_name": "HDFC ERGO",
+                                            "carrier_logo": "https://api.ins.hdfcbankuat.com/api_service/attachment/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaGNQIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--c91de5652e99118a52a2ea6b3d5d35d6ad7ef592"
+                                        },
+                                        "priority": 1,
+                                        "plan_groups": [
+                                            {
+                                                "tenure_unit": "year",
+                                                "sum_insured": 2500000,
+                                                "start_price": 12665,
+                                                "priority": 1,
+                                                "tenure": 1
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "code": "HDFC_ERGO_GAHP__5000000_1_year_ADOBE",
+                                "name": "Hdfc Ergo Ghi 50L",
+                                "products": [
+                                    {
+                                        "code": "HDFC_ERGO_GAHP",
+                                        "meta_data": {
+                                            "product_description": null,
+                                            "product_name": "HDFC Ergo - GAHP",
+                                            "carrier_name": "HDFC ERGO",
+                                            "carrier_logo": "https://api.ins.hdfcbankuat.com/api_service/attachment/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaGNQIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--c91de5652e99118a52a2ea6b3d5d35d6ad7ef592"
+                                        },
+                                        "priority": 1,
+                                        "plan_groups": [
+                                            {
+                                                "tenure_unit": "year",
+                                                "sum_insured": 5000000,
+                                                "start_price": 15053,
+                                                "priority": 1,
+                                                "tenure": 1
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ],
+                        "pricing_params": [
+                            "pricing_insured_details",
+                            "bmi",
+                            "insured_dob",
+                            "insured_relation"
+                        ],
+                        "package_name": "Adobe GHI OPD",
+                        "description": "Health Insurance",
+                        "type": "SINGLE",
+                        "priority": 1
+                    },
+                    "proposalQuestions": [
+                        {
+                            "value_type": null,
+                            "question_key": "ghd_questions",
+                            "question": null,
+                            "description": null,
+                            "section": "ghd",
+                            "is_mandatory": false,
+                            "is_editable": true,
+                            "sub_questions": [
+                                {
+                                    "value_type": "switch",
+                                    "question_key": "good_health_declaration_1",
+                                    "question": "Does any of the members proposed to be insured suffer from any pre existing disease",
+                                    "description": null,
+                                    "section": "ghd",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 1,
+                                    "can_comment": false,
+                                    "stage": "8",
+                                    "options": [
+                                        "YES",
+                                        "NO"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196980,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "switch",
+                                    "question_key": "good_health_declaration_2",
+                                    "question": "Does any of the members proposed to be insured suffer from- Hypertension, Diabetes, Hyperlipidaemia,Thyroid disorder, HIV/Aids, Heart ailments, Liver disease, Psychiatric disorders, Cancer, Stroke, Kidney Disease, Asthma/TB, Paralysis, Epilepsy, Genetic disorder, Blood Disorder, Digestive Disease, Endocrine Disease, Others than minor ailments like (Cold, Cough and fever etc)",
+                                    "description": null,
+                                    "section": "ghd",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 2,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [
+                                        "YES",
+                                        "NO"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196981,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                }
+                            ],
+                            "sequence": 0,
+                            "can_comment": false,
+                            "stage": null,
+                            "options": [],
+                            "special_option": {
+                                "data": null,
+                                "action": null,
+                                "message": null,
+                                "option": []
+                            },
+                            "id": 196979,
+                            "page": "USERINFO",
+                            "validations": {
+                                "validation_type": null,
+                                "validation_message": null,
+                                "validation_value": null
+                            }
+                        },
+                        {
+                            "value_type": null,
+                            "question_key": "your_details",
+                            "question": null,
+                            "description": null,
+                            "section": "proposer_details",
+                            "is_mandatory": false,
+                            "is_editable": true,
+                            "sub_questions": [
+                                {
+                                    "value_type": "dropdown",
+                                    "question_key": "proposer_annual_income",
+                                    "question": "What is your Annual Family Income?",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 1,
+                                    "can_comment": false,
+                                    "stage": "7",
+                                    "options": [
+                                        "Less than 20 L",
+                                        "20L - 50L",
+                                        "50L - 1 Cr",
+                                        "1Cr +"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196983,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": "Please Enter Correct Proposer Annual Income",
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "proposer_first_name",
+                                    "question": "First Name",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 1,
+                                    "can_comment": false,
+                                    "stage": "7",
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196984,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct First Name",
+                                        "validation_value": "\\A[a-zA-Z./ ]{1,125}\\z"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "proposer_pan",
+                                    "question": "PAN",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 1,
+                                    "can_comment": false,
+                                    "stage": "7",
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196999,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Valid PAN",
+                                        "validation_value": "[A-Z]{5}[0-9]{4}[A-Z]{1}"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "proposer_last_name",
+                                    "question": "Last Name",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 2,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196985,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Last Name",
+                                        "validation_value": "\\A[a-zA-Z./ ]{1,125}\\z"
+                                    }
+                                },
+                                {
+                                    "value_type": "date",
+                                    "question_key": "proposer_dob",
+                                    "question": "DOB",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 3,
+                                    "can_comment": false,
+                                    "stage": "8",
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196986,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "range",
+                                        "validation_message": "Proposer's date of birth must be within the valid age range of 18 to 60 years.",
+                                        "validation_value": "18,60.999"
+                                    }
+                                },
+                                {
+                                    "value_type": "phone_number",
+                                    "question_key": "proposer_phone_number",
+                                    "question": "Contact Number",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 4,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196987,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please enter correct  Phone Number",
+                                        "validation_value": "^[0-9]{10}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "email",
+                                    "question_key": "proposer_email",
+                                    "question": "Email",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 5,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196988,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Proposer Email",
+                                        "validation_value": "^(?!.*[<>\\*{}\\[\\]\\\\])(?!\\.)([^\\s<>\\*{}\\[\\]\\\\@.][^\\s<>\\*{}\\[\\]\\\\@]*[^\\s<>\\*{}\\[\\]\\\\@.])@[^\\s<>\\*{}\\[\\]\\\\@]+\\.[a-zA-Z]{2,}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "switch",
+                                    "question_key": "proposer_gender",
+                                    "question": "Gender",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 6,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [
+                                        "male",
+                                        "female",
+                                        "transgender"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196989,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "address_line_1",
+                                    "question": "Address Line 1",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 7,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196990,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Address Line 1",
+                                        "validation_value": "^[ a-zA-Z0-9!@#$%^&()_+=\\-|:;\"',.?~`\\/]{1,255}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "address_line_2",
+                                    "question": "Address Line 2",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 8,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196991,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Address Line 2",
+                                        "validation_value": "^[ a-zA-Z0-9!@#$%^&()_+=\\-|:;\"',.?~`\\/]{1,255}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "city",
+                                    "question": "City",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 9,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196992,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct City",
+                                        "validation_value": "^[ a-zA-Z0-9!@#$%^&()_+=\\-|:;\"',.?~`\\/]{1,125}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "state",
+                                    "question": "State",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 10,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196993,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct State",
+                                        "validation_value": "^[ a-zA-Z0-9!@#$%^&()_+=\\-|:;\"',.?~`\\/]{1,125}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "number",
+                                    "question_key": "pincode",
+                                    "question": "Pincode",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 11,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196994,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Pincode",
+                                        "validation_value": "^[0-9]{6}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "string",
+                                    "question_key": "ext_transaction_id",
+                                    "question": "External Transaction Id",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 12,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196995,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "string",
+                                    "question_key": "lg_code",
+                                    "question": "LG Code",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196996,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please enter a valid LG Code",
+                                        "validation_value": "^[a-zA-Z0-9]{1,20}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "string",
+                                    "question_key": "lc_code",
+                                    "question": "LC Code",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196997,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please enter a valid LC Code",
+                                        "validation_value": "^[a-zA-Z0-9]{1,20}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "dropdown",
+                                    "question_key": "subchannel",
+                                    "question": "Sub Channel",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [
+                                        "RBB",
+                                        "VRM",
+                                        "COP",
+                                        "Prime",
+                                        "NRI",
+                                        "EBFS",
+                                        "VSRM",
+                                        "BEU",
+                                        "ME CD",
+                                        "Virtual Care",
+                                        "AL",
+                                        "TW",
+                                        "PL",
+                                        "BL",
+                                        "HL",
+                                        "GL",
+                                        "LAP",
+                                        "SLI",
+                                        "LAS",
+                                        "EL",
+                                        "AL Infra",
+                                        "TW Infra",
+                                        "BBG",
+                                        "EEG",
+                                        "IFG/ECG",
+                                        "ECG",
+                                        "Tractor Loan",
+                                        "Agri/Rural",
+                                        "CV",
+                                        "CE",
+                                        "IFB (CD)",
+                                        "Credit Cards",
+                                        "ME",
+                                        "Marketing SMS",
+                                        "Marketing Whatsapp",
+                                        "Marketing Mail",
+                                        "VIRM",
+                                        "HCF",
+                                        "MEG",
+                                        "Wealth",
+                                        "GPC",
+                                        "NR VRM",
+                                        "MRM",
+                                        "MES",
+                                        "My cards",
+                                        "Payzapp",
+                                        "Smartwealth",
+                                        "Smart Hub Vyapar",
+                                        "Netbanking",
+                                        "Public Website",
+                                        "Mobile Banking",
+                                        "GIGA",
+                                        "HDB",
+                                        "DIGITAL BANKING INNOVATION",
+                                        "ECOM",
+                                        "CCS_POST",
+                                        "Marketing RCS",
+                                        "Marketing VOICE",
+                                        "Marketing True caller",
+                                        "BAAS",
+                                        "TPP Digital",
+                                        "Debit Card",
+                                        "Marketing Expressway"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 196998,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "dropdown",
+                                    "question_key": "auto_renewal",
+                                    "question": "Auto Renewal",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [
+                                        "true",
+                                        "false"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 197000,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "mandate_id",
+                                    "question": "Mandate ID",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 197001,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": "Mandate ID must be alphanumeric and up to 250 characters long.",
+                                        "validation_value": "^[a-zA-Z0-9]{1,250}$"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "address_type",
+                                    "question": "Address Type",
+                                    "description": null,
+                                    "section": "proposer_details",
+                                    "is_mandatory": false,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 0,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 199965,
+                                    "page": "USERINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Address Type",
+                                        "validation_value": "^[a-zA-Z ]{1,50}$"
+                                    }
+                                }
+                            ],
+                            "sequence": 0,
+                            "can_comment": false,
+                            "stage": "4",
+                            "options": [],
+                            "special_option": {
+                                "data": null,
+                                "action": null,
+                                "message": null,
+                                "option": []
+                            },
+                            "id": 196982,
+                            "page": "USERINFO",
+                            "validations": {
+                                "validation_type": null,
+                                "validation_message": null,
+                                "validation_value": null
+                            }
+                        },
+                        {
+                            "value_type": null,
+                            "question_key": "nominee_details",
+                            "question": null,
+                            "description": null,
+                            "section": "nominee_details",
+                            "is_mandatory": false,
+                            "is_editable": true,
+                            "sub_questions": [
+                                {
+                                    "value_type": "text",
+                                    "question_key": "nominee_first_name",
+                                    "question": "Nominee Name",
+                                    "description": null,
+                                    "section": "nominee_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 1,
+                                    "can_comment": false,
+                                    "stage": "1",
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 197003,
+                                    "page": "NOMINEEINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Nominee Name",
+                                        "validation_value": "\\A[a-zA-Z./ ]{1,125}\\z"
+                                    }
+                                },
+                                {
+                                    "value_type": "dropdown",
+                                    "question_key": "nominee_relation",
+                                    "question": "Nominee relation",
+                                    "description": null,
+                                    "section": "nominee_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 3,
+                                    "can_comment": false,
+                                    "stage": "2",
+                                    "options": [
+                                        "spouse",
+                                        "son",
+                                        "daughter",
+                                        "mother",
+                                        "father",
+                                        "brother",
+                                        "sister",
+                                        "father-in-law",
+                                        "mother-in-law",
+                                        "sister-in-law",
+                                        "brother-in-law",
+                                        "son-in-law",
+                                        "daughter-in-law",
+                                        "grand-mother",
+                                        "grand-father",
+                                        "grand-son",
+                                        "grand-daughter"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 197004,
+                                    "page": "NOMINEEINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "number",
+                                    "question_key": "nominee_age",
+                                    "question": "Nominee Age",
+                                    "description": null,
+                                    "section": "nominee_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 4,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 197005,
+                                    "page": "NOMINEEINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Nominee Age should be between 18 to 99",
+                                        "validation_value": "^(?:1[89]|[2-9]\\d)$"
+                                    }
+                                }
+                            ],
+                            "sequence": 0,
+                            "can_comment": false,
+                            "stage": null,
+                            "options": [],
+                            "special_option": {
+                                "data": null,
+                                "action": null,
+                                "message": null,
+                                "option": []
+                            },
+                            "id": 197002,
+                            "page": "NOMINEEINFO",
+                            "validations": {
+                                "validation_type": null,
+                                "validation_message": null,
+                                "validation_value": null
+                            }
+                        },
+                        {
+                            "value_type": null,
+                            "question_key": "Insured_details",
+                            "question": null,
+                            "description": null,
+                            "section": "insured_details",
+                            "is_mandatory": true,
+                            "is_editable": true,
+                            "sub_questions": [
+                                {
+                                    "value_type": "text",
+                                    "question_key": "insured_first_name",
+                                    "question": "Insured first Name",
+                                    "description": null,
+                                    "section": "insured_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 1,
+                                    "can_comment": false,
+                                    "stage": "2",
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 197007,
+                                    "page": "INSUREDINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Insured First Name",
+                                        "validation_value": "\\A[a-zA-Z./ ]{1,125}\\z"
+                                    }
+                                },
+                                {
+                                    "value_type": "text",
+                                    "question_key": "insured_last_name",
+                                    "question": "Insured last Name",
+                                    "description": null,
+                                    "section": "insured_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 2,
+                                    "can_comment": false,
+                                    "stage": "2",
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 197008,
+                                    "page": "INSUREDINFO",
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": "Please Enter Correct Insured Last Name",
+                                        "validation_value": "\\A[a-zA-Z./ ]{1,125}\\z"
+                                    }
+                                },
+                                {
+                                    "value_type": "switch",
+                                    "question_key": "insured_gender",
+                                    "question": "Insured Gender",
+                                    "description": null,
+                                    "section": "insured_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 4,
+                                    "can_comment": false,
+                                    "stage": "2",
+                                    "options": [
+                                        "male",
+                                        "female",
+                                        "transgender"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 197009,
+                                    "page": "INSUREDINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                },
+                                {
+                                    "value_type": "dropdown",
+                                    "question_key": "insured_marital_status",
+                                    "question": "Insured Marital status",
+                                    "description": null,
+                                    "section": "insured_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 5,
+                                    "can_comment": false,
+                                    "stage": "2",
+                                    "options": [
+                                        "single",
+                                        "married",
+                                        "divorced",
+                                        "separated",
+                                        "widowed"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 197010,
+                                    "page": "INSUREDINFO",
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                }
+                            ],
+                            "sequence": 0,
+                            "can_comment": false,
+                            "stage": null,
+                            "options": [],
+                            "special_option": {
+                                "data": null,
+                                "action": null,
+                                "message": null,
+                                "option": []
+                            },
+                            "id": 197006,
+                            "page": "INSUREDINFO",
+                            "validations": {
+                                "validation_type": null,
+                                "validation_message": null,
+                                "validation_value": null
+                            }
+                        }
+                    ],
+                    "pricingQuestions": [
+                        {
+                            "value_type": null,
+                            "question_key": "pricing_insured_details",
+                            "question": null,
+                            "description": null,
+                            "section": "insured_details",
+                            "is_mandatory": false,
+                            "is_editable": true,
+                            "sub_questions": [
+                                {
+                                    "value_type": "bmi",
+                                    "question_key": "bmi",
+                                    "question": "BMI",
+                                    "description": null,
+                                    "section": "insured_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 6,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": {
+                                            "fields": [
+                                                {
+                                                    "weight": "kg",
+                                                    "height": "cm"
+                                                }
+                                            ],
+                                            "bmi_range": [
+                                                {
+                                                    "max_age": 60.999,
+                                                    "max_bmi": 30,
+                                                    "min_age": 18,
+                                                    "min_bmi": 16.1
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    "id": 197012,
+                                    "page": null,
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": null,
+                                        "validation_value": "^([0-9]{3})$"
+                                    }
+                                },
+                                {
+                                    "value_type": "date",
+                                    "question_key": "insured_dob",
+                                    "question": "Insured DOB",
+                                    "description": null,
+                                    "section": "insured_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 7,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 197013,
+                                    "page": null,
+                                    "validations": {
+                                        "validation_type": "regex",
+                                        "validation_message": null,
+                                        "validation_value": "^(0[1-9]|[12][0-9]|3[01])([-/])(0[1-9]|1[0-2])\\2(\\d{4})$"
+                                    }
+                                },
+                                {
+                                    "value_type": "dropdown",
+                                    "question_key": "insured_relation",
+                                    "question": "Who needs health cover",
+                                    "description": null,
+                                    "section": "insured_details",
+                                    "is_mandatory": true,
+                                    "is_editable": true,
+                                    "sub_questions": [],
+                                    "sequence": 8,
+                                    "can_comment": false,
+                                    "stage": null,
+                                    "options": [
+                                        "self",
+                                        "spouse",
+                                        "kid1",
+                                        "kid2"
+                                    ],
+                                    "special_option": {
+                                        "data": null,
+                                        "action": null,
+                                        "message": null,
+                                        "option": []
+                                    },
+                                    "id": 197014,
+                                    "page": null,
+                                    "validations": {
+                                        "validation_type": null,
+                                        "validation_message": null,
+                                        "validation_value": null
+                                    }
+                                }
+                            ],
+                            "sequence": 0,
+                            "can_comment": false,
+                            "stage": null,
+                            "options": [],
+                            "special_option": {
+                                "data": null,
+                                "action": null,
+                                "message": null,
+                                "option": []
+                            },
+                            "id": 197011,
+                            "page": null,
+                            "validations": {
+                                "validation_type": null,
+                                "validation_message": null,
+                                "validation_value": null
+                            }
+                        }
+                    ],
+                    "content": {
+                        "background_color": null,
+                        "sections": [
+                            {
+                                "code": "GHI_DispName",
+                                "widget_sub_type": "info_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362890,
+                                        "info": "HDFC ERGO Group Health Insurance - PREMIUM plan"
+                                    }
+                                ],
+                                "id": 78320,
+                                "title": "DisplayName",
+                                "alignment": "Center",
+                                "section_key": "ADOBE_GHI_32e5",
+                                "widget_type": "content",
+                                "order": 0
+                            },
+                            {
+                                "code": "GHI_Highlights",
+                                "widget_sub_type": "bullet_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "Hospital",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362891,
+                                        "info": "In-Patient Hospitalization"
+                                    },
+                                    {
+                                        "sequence": 1,
+                                        "info_3": "Wellness",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362892,
+                                        "info": "Convalescence Benefit"
+                                    },
+                                    {
+                                        "sequence": 2,
+                                        "info_3": "Flight",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362893,
+                                        "info": "Air Ambulance (within India)"
+                                    },
+                                    {
+                                        "sequence": 3,
+                                        "info_3": "Empty Wallet Add",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362894,
+                                        "info": "Restore Benefit"
+                                    },
+                                    {
+                                        "sequence": 4,
+                                        "info_3": "Reissue Card",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362895,
+                                        "info": "Unlimited Restore Benefit"
+                                    },
+                                    {
+                                        "sequence": 5,
+                                        "info_3": "Recharge",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362896,
+                                        "info": "HDFC ERGO Group OPD Care (Add-on)"
+                                    }
+                                ],
+                                "id": 78321,
+                                "title": "Highlights",
+                                "alignment": "Center",
+                                "section_key": "ADOBE_GHI_ee15",
+                                "widget_type": "content",
+                                "order": 0
+                            },
+                            {
+                                "code": "GHI_Features",
+                                "widget_sub_type": "bullet_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "Hospital",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362897,
+                                        "info": "In-Patient Hospitalization"
+                                    },
+                                    {
+                                        "sequence": 1,
+                                        "info_3": "Medical Health Insurance",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362898,
+                                        "info": "Room Rent, Boarding Charges and Intensive Care Unit covered at actuals"
+                                    },
+                                    {
+                                        "sequence": 2,
+                                        "info_3": "Money/Money Time",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362899,
+                                        "info": "Pre-Hospitalization Medical Expenses Cover: upto 90 Days"
+                                    },
+                                    {
+                                        "sequence": 3,
+                                        "info_3": "Money/Money Time",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362900,
+                                        "info": "Post-Hospitalization Medical Expenses Cover: upto 180 Days"
+                                    },
+                                    {
+                                        "sequence": 4,
+                                        "info_3": "Essential health",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362901,
+                                        "info": "Day Care Procedures"
+                                    },
+                                    {
+                                        "sequence": 5,
+                                        "info_3": "Health Care",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362902,
+                                        "info": "Domiciliary Hospitalization"
+                                    },
+                                    {
+                                        "sequence": 6,
+                                        "info_3": "Medicines",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362903,
+                                        "info": "Alternative Treatment"
+                                    },
+                                    {
+                                        "sequence": 7,
+                                        "info_3": "Donation",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362904,
+                                        "info": "Organ Donor Expenses"
+                                    },
+                                    {
+                                        "sequence": 8,
+                                        "info_3": "Home(Essential)",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362905,
+                                        "info": "Home Health Care"
+                                    },
+                                    {
+                                        "sequence": 9,
+                                        "info_3": "Commercial Vehicle Loan",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362906,
+                                        "info": "Road Ambulance Cover (within India): Rs.5000/- per hospitalization"
+                                    },
+                                    {
+                                        "sequence": 10,
+                                        "info_3": "Wellness",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362907,
+                                        "info": "Convalescence Benefit (for at least 10 days of contd. hospitalization) - Rs.10,000/-"
+                                    },
+                                    {
+                                        "sequence": 11,
+                                        "info_3": "Flight",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362908,
+                                        "info": "Air Ambulance (India Only) - At Actuals"
+                                    },
+                                    {
+                                        "sequence": 12,
+                                        "info_3": "Empty Wallet Add",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362909,
+                                        "info": "Restore Benefit - 100% of Base Sum Insured"
+                                    },
+                                    {
+                                        "sequence": 13,
+                                        "info_3": "Health Insurance",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362910,
+                                        "info": "Protect Benefit - Covered"
+                                    },
+                                    {
+                                        "sequence": 14,
+                                        "info_3": "Reissue Card",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362911,
+                                        "info": "Unlimited Restore - Unlimited times (For any Illness)"
+                                    },
+                                    {
+                                        "sequence": 15,
+                                        "info_3": "Wallet Money",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362912,
+                                        "info": "Cumulative Bonus: 50% of the Base Sum Insured upon completion of each policy year, up to a maximum of 100% of the base sum insured"
+                                    },
+                                    {
+                                        "sequence": 16,
+                                        "info_3": "Recharge",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362913,
+                                        "info": "HDFC ERGO Group OPD Care (Add-on) - Doctor Consultations (In-person), Investigations Cover, (Pathology and Radiology) and Pharmacy Cover:\nIndividual: Sum Insured 5/10L: Rs.4,000/- | Sum Insured 25/50L: Rs.7,500/-\nFloater: Sum Insured 5/10/25/50L: Rs.10,000/-"
+                                    }
+                                ],
+                                "id": 78322,
+                                "title": "Features & Benefits",
+                                "alignment": "Center",
+                                "section_key": "ADOBE_GHI_aeb1",
+                                "widget_type": "content",
+                                "order": 0
+                            },
+                            {
+                                "code": "GHI_WaitingPeriod",
+                                "widget_sub_type": "info_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362914,
+                                        "info": "Waiting Period for HDFC ERGO Group Health Insurance"
+                                    },
+                                    {
+                                        "sequence": 1,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362915,
+                                        "info": "General waiting period: 30 Days"
+                                    },
+                                    {
+                                        "sequence": 2,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362916,
+                                        "info": "Waiting Period for listed illnesses and Procedures: 24 Months"
+                                    },
+                                    {
+                                        "sequence": 3,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362917,
+                                        "info": "Waiting Period for Pre-existing conditions: 24 Months"
+                                    },
+                                    {
+                                        "sequence": 4,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362918,
+                                        "info": "Waiting Period for HDFC ERGO Group OPD Care (Add On) - General waiting period: 30 Days"
+                                    }
+                                ],
+                                "id": 78323,
+                                "title": "Waiting period",
+                                "alignment": "Center",
+                                "section_key": "ADOBE_GHI_bbf3",
+                                "widget_type": "content",
+                                "order": 0
+                            },
+                            {
+                                "code": "GHI_Exclusions",
+                                "widget_sub_type": "bullet_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362919,
+                                        "info": "Congenital external diseases, defects or anomalies"
+                                    },
+                                    {
+                                        "sequence": 1,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362920,
+                                        "info": "Expenses related to any admission primarily for diagnostics and evaluation"
+                                    },
+                                    {
+                                        "sequence": 2,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362921,
+                                        "info": "War or any act of war, invasion, act of foreign enemy, Nuclear, Chemical or Biological attack or weapons, radiation of any kind"
+                                    },
+                                    {
+                                        "sequence": 3,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362922,
+                                        "info": "Expenses for cosmetic or plastic surgery or any treatment to change appearance unless for reconstruction following an Accident, Burn(s) or Cancer or as part of Medically Necessary Treatment"
+                                    },
+                                    {
+                                        "sequence": 4,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362923,
+                                        "info": "Any Insured Person committing or attempting to commit intentional self-injury or attempted suicide or suicide"
+                                    },
+                                    {
+                                        "sequence": 5,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362924,
+                                        "info": "Treatment for Alcoholism, drug or substance abuse or any addictive condition and consequences thereof"
+                                    },
+                                    {
+                                        "sequence": 6,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362925,
+                                        "info": "(For complete list please refer policy wordings)"
+                                    }
+                                ],
+                                "id": 78324,
+                                "title": "Exclusions",
+                                "alignment": "Center",
+                                "section_key": "ADOBE_GHI_fe5f",
+                                "widget_type": "content",
+                                "order": 0
+                            },
+                            {
+                                "code": "GHI_Disclaimer",
+                                "widget_sub_type": "info_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362926,
+                                        "info": "Terms & Conditions apply. HDFC ERGO General Insurance Company Limited. IRDAI Reg. No.146. CIN:U66030MH2007PLC177117. Registered & Corporate Office: 6th Floor, Leela Business Park, Andheri-Kurla Road, Andheri (East), Mumbai - 400 059. For more details on the risk factors, terms and conditions, please read the sales brochure/ prospectus before concluding the sale. The above-mentioned product is underwritten by HDFC ERGO General Insurance Company Limited. HDFC Bank Limited (Senapati Bapat Marg, Lower Parel, Mumbai - 400 013) is an authorized corporate agent of HDFC ERGO General Insurance Company Limited. IRDAI License No. CA0010. UIN: HDFC ERGO Group Health Insurance - HDFHLGP24095V032425 | HDFC ERGO Group OPD Care (Add-on) - HDFHLGA24091V012324"
+                                    }
+                                ],
+                                "id": 78325,
+                                "title": "Disclaimer",
+                                "alignment": "Center",
+                                "section_key": "ADOBE_GHI_5e2d",
+                                "widget_type": "content",
+                                "order": 0
+                            },
+                            {
+                                "code": "GHI_TnC",
+                                "widget_sub_type": "info_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362927,
+                                        "info": "Declaration & Warranty on behalf of all Persons proposed to be insured:"
+                                    },
+                                    {
+                                        "sequence": 1,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362928,
+                                        "info": "I/We hereby declare on my behalf and on behalf of all persons proposed to be insured that the above statements are true and complete in all respects to the best of my knowledge and that I/We am/are authorized to propose on behalf of these other persons."
+                                    },
+                                    {
+                                        "sequence": 2,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362929,
+                                        "info": "I understand that the information provided by me will form the basis of insurance policy, is subject to the Board approved under writing policy of the Insurance company and that the policy will come into force only after full receipt to the premium chargeable."
+                                    },
+                                    {
+                                        "sequence": 3,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362930,
+                                        "info": "I/We further declare that I/We will notify in writing any change occurring in the occupation or general health of the life to be insured/proposer after the proposal has been submitted but before communication of the risk acceptance by the company."
+                                    },
+                                    {
+                                        "sequence": 4,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362931,
+                                        "info": "I/We declare and further consent to the company. Seeking medical information from any hospital who at any time has attended on the life to be insured/proposer or from any past or present employer concerning anything which affects the physical and mental health of the life to be assured/ proposer and seeking information from any insurance company to which an application or insurance on the life to be assured/proposer has been made for the purpose of underwriting the proposal and /or claim settlement."
+                                    },
+                                    {
+                                        "sequence": 5,
+                                        "info_3": "Bullet",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362932,
+                                        "info": "I/We authorize the company to share information pertaining to my proposal including the medical records for the sole purpose of proposal underwriting and/ or claims settlement and with any Governmental and/or Regulatory Authority."
+                                    },
+                                    {
+                                        "sequence": 6,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362933,
+                                        "info": "Note: The liability of the company does not commence until the acceptance of the proposal has been formally intimated by the insured and full premium has been realized by the company."
+                                    },
+                                    {
+                                        "sequence": 7,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362934,
+                                        "info": "We are under no obligation to accept any proposal for insurance. The acceptance of the proposal for insurance shall be subject to UW approval and shall be at the company's sole and absolute discretion. In the event of acceptance of the Proposal for insurance by HDFC ERGO General Insurance Company Limited, such acceptance shall be specifically intimated to the Proposer by HDFC ERGO General Insurance Company Limited along with the date from which the insurance Cover shall become effective. HDFC ERGO General Insurance Company Limited shall not be liable for any claim in respect of an event giving rise to a claim covered under the Policy of Insurance that has occurred prior to policy issuance is not covered under this policy"
+                                    },
+                                    {
+                                        "sequence": 8,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362935,
+                                        "info": "Fraud Warning: This policy shall be voidable at the option of the Company in the event of misrepresentation, mis-description, or non-disclosure of any material particulars by the Proposer. Any person who, knowingly and with intent to fraud the insurance company or any other person, files a proposal for insurance containing any false information, or conceals or the purpose of misleading, Information concerning any fact material thereto, commits a fraudulent insurance act, which will render the policy voidable at the sole discretion of the insurance company and result in a denial of insurance benefits."
+                                    },
+                                    {
+                                        "sequence": 9,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362936,
+                                        "info": "Anti-Rebating Warning: As per Section 41 of the Insurance Act 1938,as amended, the practice of rebating is prohibited, as follows: No person shall allow or offer to allow, either directly or indirectly, as an inducement to any person to take out or renew or continue an insurance policy in respect to any kind of risk relating to lives or property in India, any rebate of the whole or part of the commission payable or any rebate of the premium shown on the policy, nor shall any person taking out or renewing or continuing a policy accept any rebate, except such rebate as may be allowed in accordance with the published prospectus or tables of the insurer. Violation of Section 41 of the Insurance Act 1938, as amended, shall be punishable with a fine which may extend to Rs.10Lakhs."
+                                    }
+                                ],
+                                "id": 78326,
+                                "title": "Terms & Conditions",
+                                "alignment": "Center",
+                                "section_key": "ADOBE_GHI_5740",
+                                "widget_type": "content",
+                                "order": 0
+                            },
+                            {
+                                "code": "GHI_Footer",
+                                "widget_sub_type": "info_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362937,
+                                        "info": "Terms & Conditions apply. HDFC ERGO General Insurance Company Limited. IRDAI Reg. No.146. CIN:U66030MH2007PLC177117. Registered & Corporate Office: 6th Floor, Leela Business Park, Andheri-Kurla Road, Andheri (East), Mumbai - 400 059. For more details on the risk factors, terms and conditions, please read the sales brochure/ prospectus before concluding the sale. The above-mentioned product is underwritten by HDFC ERGO General Insurance Company Limited. HDFC Bank Limited (Senapati Bapat Marg, Lower Parel, Mumbai - 400 013) is an authorized corporate agent of HDFC ERGO General Insurance Company Limited. IRDAI License No. CA0010. UIN: HDFC ERGO Group Health Insurance - HDFHLGP24095V032425 | HDFC ERGO Group OPD Care (Add-on) - HDFHLGA24091V012324"
+                                    }
+                                ],
+                                "id": 78327,
+                                "title": "Footer",
+                                "alignment": "Center",
+                                "section_key": "ADOBE_GHI_01df",
+                                "widget_type": "content",
+                                "order": 0
+                            },
+                            {
+                                "code": "GHI_Declaration",
+                                "widget_sub_type": "info_list",
+                                "background": "",
+                                "icon": {
+                                    "file_name": null,
+                                    "url": "",
+                                    "file_size": null,
+                                    "image_type": null
+                                },
+                                "description": "",
+                                "details": [
+                                    {
+                                        "sequence": 0,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362938,
+                                        "info": "I hereby declare that I have a HDFC Bank Relationship - (Bank Account/Credit card /LOS Number)"
+                                    },
+                                    {
+                                        "sequence": 1,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362939,
+                                        "info": "I have understood the Coverage & Benefits payable under the plan and the insurance plan opted by me is on a voluntary basis and as per my requirement."
+                                    },
+                                    {
+                                        "sequence": 2,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362940,
+                                        "info": "I have read and understood the features of policy and agree to proceed with my application."
+                                    },
+                                    {
+                                        "sequence": 3,
+                                        "info_3": "",
+                                        "icon": "",
+                                        "icon_2": "",
+                                        "info_2": "",
+                                        "id": 362941,
+                                        "info": "We will refund (Excess Premium / PPC reimbursement / Cancellation) directly into your account / card which was used to pay premium for this policy."
+                                    }
+                                ],
+                                "id": 78328,
+                                "title": "Declaration",
+                                "alignment": "Center",
+                                "section_key": "ADOBE_GHI_d9cb",
+                                "widget_type": "content",
+                                "order": 0
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "status": {
+            "code": "0000",
+            "message": "Request succeeded"
+        }
+    },
+    "configVersionId": null,
+    "maintenanceType": null,
+    "status": {
+        "isOverriden": false,
+        "replyText": "0",
+        "internalReferenceNumber": "2026104351890659",
+        "replyCode": 0,
+        "memo": null,
+        "errorCode": "0",
+        "validationErrors": null,
+        "externalReferenceNo": "234234",
+        "postingDate": {
+            "dateString": "20260414000000"
+        },
+        "extendedReply": {
+            "messages": null
+        },
+        "userReferenceNumber": null
+    }
+},
+    "errorMessage": "0",
+    "errorCode": "0"
+}
